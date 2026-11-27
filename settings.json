@@ -6,7 +6,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "LiterallyJstAServer.aternos.me",
+    "ip": 
     "port": 19378,
     "version": "1.21.11",
     "try-creative": false
